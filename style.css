@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(124, 124, 179);
+}
+p{
+    color: rgb(120, 199, 199);
+}
+image{ background-image: -webkit-image-set("images/unikin") ;
+width: 200px;
+left:  100px;
+
+}
